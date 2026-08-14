@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gerador de Senhas</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+    <h1> Password Forge</h1>
+    <p class="subtitle">Crie senhas fortes em segundos</p>
+
+    <div class="password-box">
+      <input type="text" id="password" readonly placeholder="Sua senha aparecerá aqui..."/>
+      <button id="copyBtn"></button>
+    </div>
+
+    <div class="strength">
+      <div id="strengthBar"></div>
+    </div>
+    <p id="strengthText">Força da senha: -</p>
+
+    <div class="settings">
+
+      <label>
+        Tamanho: <span id="lengthValue">12</span>
+      </label>
+      <input type="range" id="length" min="4" max="32" value="12"/>
+
+      <div class="options">
+        <label><input type="checkbox" id="lower" checked/> minúsculas</label>
+        <label><input type="checkbox" id="upper" checked/> maiúsculas</label>
+        <label><input type="checkbox" id="numbers" checked/> números</label>
+        <label><input type="checkbox" id="symbols"/> símbolos</label>
+      </div>
+
+    </div>
+
+    <button id="generateBtn"> Gerar nova senha</button>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
